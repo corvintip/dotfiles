@@ -1,10 +1,8 @@
 return {
-  "ahmedkhalf/project.nvim",
-  init = function()
-    require("project_nvim").setup {
-      -- your configuration comes here
-      -- or leave it empty to use the default settings
-      -- refer to the configuration section below
-    }
-  end
+  {
+    'DrKJeff16/project.nvim',
+    cond = vim.fn.executable('fd') == 1 or vim.fn.executable('fdfind') == 1,
+    dependencies = {},
+    opts = {},
+  }
 }
